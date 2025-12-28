@@ -1,0 +1,1 @@
+{"tmd2725_platform.als":{"owner":"sns_tmd2725","fac_cal":{"type":"grp","ver":"0","data":""},"custom_cal":{"type":"grp","ver":"0","data":""},"def_config":{"type":"grp","ver":"0","data":""}}}

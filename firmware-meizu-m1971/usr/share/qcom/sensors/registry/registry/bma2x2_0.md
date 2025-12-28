@@ -1,0 +1,1 @@
+{"bma2x2_0.md":{"owner":"sns_bma2x2","config":{"type":"grp","ver":"0","data":""}}}

@@ -1,0 +1,7 @@
+Package: firmware-meizu-m1971
+Version: 1.0
+Architecture: arm64
+Maintainer: GengWei1997 <anonymous@localhost>
+Conflicts: linux-firmware
+Replaces: linux-firmware
+Description: Firmware blobs for Meizu 16s

@@ -1,0 +1,1 @@
+{"lsm6ds3_0.md":{"owner":"sns_lsm6ds3","config":{"type":"grp","ver":"0","data":""}}}
